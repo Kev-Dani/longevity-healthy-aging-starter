@@ -1,0 +1,18 @@
+{
+  "name": "longevity-healthy-aging-starter",
+  "displayName": "Working Out for Longevity & Healthy Aging - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, friendly, evidence-based introduction to exercise for healthy aging, for adults 40 and over in Canada and the United States: beginners starting from zero, active people who want to stay strong for decades, people 65 and over who care about balance and staying independent, and adult children helping a parent. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/longevity-healthy-aging-starter",
+  "supportUrl": "https://github.com/Kev-Dani/longevity-healthy-aging-starter/issues",
+  "keywords": [
+    "healthy aging",
+    "longevity",
+    "balance",
+    "strength",
+    "exercise over 50"
+  ]
+}
